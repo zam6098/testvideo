@@ -7,6 +7,9 @@ import cairo
 import engine as E
 from engine import W, H, FPS, text, text_w, clamp, seg, GOLD, WHITE, FONT, rrect
 import scenes as SC
+STYLE = os.environ.get('STYLE', 'flat')
+if STYLE == 'flat':
+    import flat_scenes as FS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'out')
@@ -87,16 +90,16 @@ def draw_subs(ctx, t):
     for li, line in enumerate(lines):
         y = y0 + li * 66
         words = line.split()
-        widths = [text_w(ctx, w + ' ', size) for w in words]
-        tw = sum(widths) - text_w(ctx, ' ', size)
+        widths = [text_w(ctx, w + ' ', size, 'Inter ExtraBold') for w in words]
+        tw = sum(widths) - text_w(ctx, ' ', size, 'Inter ExtraBold')
         # backing bar
         ctx.save()
         rrect(ctx, W / 2 - tw / 2 - 22, y - 36, tw + 44, 72, 14)
-        ctx.set_source_rgba(0.02, 0.03, 0.1, 0.72 * ap); ctx.fill(); ctx.restore()
+        ctx.set_source_rgba(0.03, 0.03, 0.06, 0.78 * ap); ctx.fill(); ctx.restore()
         x = W / 2 - tw / 2
         for w, ww in zip(words, widths):
             col = GOLD if re.search(r'\d', w) else WHITE
-            text(ctx, w, x, y, size, col, 'l', alpha=ap, stroke=0, shadow=False)
+            text(ctx, w, x, y, size, col, 'l', font='Inter ExtraBold', alpha=ap, stroke=0, shadow=False)
             x += ww
 
 # ------------------------------------------------------------------ frame
@@ -104,7 +107,7 @@ _scene_objs = None
 def scenes():
     global _scene_objs
     if _scene_objs is None:
-        _scene_objs = [cls(info) for cls, info in zip(SC.SCENES, TIM['scenes'])]
+        _scene_objs = [cls(info) for cls, info in zip(FS.SCENES if STYLE == 'flat' else SC.SCENES, TIM['scenes'])]
     return _scene_objs
 
 GRAIN = None
@@ -136,9 +139,10 @@ def render_frame(fi):
     s.render(ctx, lt)
     ctx.restore()
     # film grain (overlay)
-    g, _ = grain()[fi % 4]
-    ctx.save(); ctx.scale(2, 2); ctx.set_source_surface(g); ctx.set_operator(cairo.OPERATOR_OVERLAY)
-    ctx.paint_with_alpha(0.25); ctx.restore()
+    if STYLE != 'flat':
+        g, _ = grain()[fi % 4]
+        ctx.save(); ctx.scale(2, 2); ctx.set_source_surface(g); ctx.set_operator(cairo.OPERATOR_OVERLAY)
+        ctx.paint_with_alpha(0.25); ctx.restore()
     draw_subs(ctx, t)
     surf.flush()
     return surf
