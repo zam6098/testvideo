@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:02,758
+Apa maknanya kepada pemain?
+
+2
+00:00:02,708 --> 00:00:05,078
+Lihat situasi ini.
+
+3
+00:00:05,078 --> 00:00:11,054
+Seorang pemain bermula perlahan, dan lawannya terus mendahului 8 berbalas 3.
+
+4
+00:00:11,054 --> 00:00:16,744
+Dalam format 21 mata, lawan masih perlukan 13 mata lagi.
+
+5
+00:00:16,744 --> 00:00:21,028
+Dalam format 15 mata, hanya 7 mata lagi.
+
+6
+00:00:21,028 --> 00:00:23,684
+Pemain perlu bermula pantas.
+
+7
+00:00:23,684 --> 00:00:30,494
+Setiap kesilapan menjadi lebih mahal, manakala peluang untuk bangkit daripada ketinggalan semakin terhad.
+

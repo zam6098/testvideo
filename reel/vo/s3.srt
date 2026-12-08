@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:02,445
+Sekarang, cuba teka.
+
+2
+00:00:02,395 --> 00:00:04,973
+Kedudukan 14 sama.
+
+3
+00:00:04,973 --> 00:00:06,757
+Siapa menang?
+
+4
+00:00:06,757 --> 00:00:11,588
+Jika terikat 14 sama, pemain perlu mendahului dua mata.
+
+5
+00:00:11,588 --> 00:00:15,442
+15 berbalas 14, belum cukup.
+
+6
+00:00:15,442 --> 00:00:19,361
+16 berbalas 14, barulah menang!
+
+7
+00:00:19,361 --> 00:00:22,721
+Tetapi rali tak boleh berterusan tanpa had.
+
+8
+00:00:22,721 --> 00:00:26,015
+Mata maksimum ialah 21.
+
+9
+00:00:26,015 --> 00:00:31,497
+Jika terikat 20 sama, mata ke-21 menentukan pemenang.
+

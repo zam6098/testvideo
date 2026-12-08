@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:02,419
+Mari lihat angkanya.
+
+2
+00:00:02,369 --> 00:00:09,036
+Untuk menang dua set terus, pemain dahulunya memerlukan sekurang-kurangnya 42 mata.
+
+3
+00:00:09,036 --> 00:00:11,888
+Kini, hanya 30 mata.
+
+4
+00:00:11,888 --> 00:00:17,148
+Itu 28.6 peratus kurang mata kemenangan minimum.
+
+5
+00:00:17,148 --> 00:00:22,356
+Ingat, ini merujuk kepada mata minimum, bukan tempoh perlawanan.
+
+6
+00:00:22,356 --> 00:00:32,539
+BWF menyasarkan perlawanan lebih pantas, detik kritikal lebih awal, serta potensi mengurangkan keletihan pemain dan menarik lebih ramai penonton.
+

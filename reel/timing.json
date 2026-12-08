@@ -1,0 +1,247 @@
+{
+ "tempo": 1.06,
+ "total": 180.0,
+ "scenes": [
+  {
+   "id": "s1",
+   "start": 0.0,
+   "dur": 16.5137,
+   "vo_at": 0.05,
+   "cues": [
+    [
+     0.144,
+     6.202,
+     "Mulai 2027, badminton tak lagi dimainkan dengan sistem 21 mata!"
+    ],
+    [
+     6.155,
+     13.108,
+     "Bermula 4 Januari 2027, ini antara perubahan terbesar dalam sejarah sukan ini."
+    ],
+    [
+     13.108,
+     16.068,
+     "Jom kita fahami apa yang berubah."
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 16.5137,
+   "dur": 37.5469,
+   "vo_at": 0.35,
+   "cues": [
+    [
+     0.444,
+     9.462,
+     "BWF memperkenalkan format tiga set, 15 mata, yang diluluskan pada 25 April 2026."
+    ],
+    [
+     9.415,
+     15.742,
+     "Sebelum ini, setiap set dimainkan hingga 21 mata, dengan rehat pada 11 mata."
+    ],
+    [
+     15.742,
+     19.267,
+     "Kini, set dimenangi pada 15 mata."
+    ],
+    [
+     19.267,
+     22.952,
+     "Setiap rali yang dimenangi tetap memberikan satu mata."
+    ],
+    [
+     22.952,
+     28.885,
+     "Pemain masih perlu memenangi dua set, tetapi rehat 60 saat kini pada lapan mata."
+    ],
+    [
+     28.885,
+     36.525,
+     "Dalam set penentuan, pemain bertukar gelanggang pada lapan mata, dan rehat dua minit antara set kekal seperti biasa."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 54.0606,
+   "dur": 31.0941,
+   "vo_at": 0.35,
+   "cues": [
+    [
+     0.444,
+     2.657,
+     "Sekarang, cuba teka."
+    ],
+    [
+     2.609,
+     5.042,
+     "Kedudukan 14 sama."
+    ],
+    [
+     5.042,
+     6.725,
+     "Siapa menang?"
+    ],
+    [
+     6.725,
+     11.282,
+     "Jika terikat 14 sama, pemain perlu mendahului dua mata."
+    ],
+    [
+     11.282,
+     14.918,
+     "15 berbalas 14, belum cukup."
+    ],
+    [
+     14.918,
+     18.615,
+     "16 berbalas 14, barulah menang!"
+    ],
+    [
+     18.615,
+     21.785,
+     "Tetapi rali tak boleh berterusan tanpa had."
+    ],
+    [
+     21.785,
+     24.892,
+     "Mata maksimum ialah 21."
+    ],
+    [
+     24.892,
+     30.064,
+     "Jika terikat 20 sama, mata ke-21 menentukan pemenang."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 85.1546,
+   "dur": 30.1431,
+   "vo_at": 0.35,
+   "cues": [
+    [
+     0.444,
+     2.952,
+     "Apa maknanya kepada pemain?"
+    ],
+    [
+     2.905,
+     5.141,
+     "Lihat situasi ini."
+    ],
+    [
+     5.141,
+     10.778,
+     "Seorang pemain bermula perlahan, dan lawannya terus mendahului 8 berbalas 3."
+    ],
+    [
+     10.778,
+     16.146,
+     "Dalam format 21 mata, lawan masih perlukan 13 mata lagi."
+    ],
+    [
+     16.146,
+     20.188,
+     "Dalam format 15 mata, hanya 7 mata lagi."
+    ],
+    [
+     20.188,
+     22.693,
+     "Pemain perlu bermula pantas."
+    ],
+    [
+     22.693,
+     29.118,
+     "Setiap kesilapan menjadi lebih mahal, manakala peluang untuk bangkit daripada ketinggalan semakin terhad."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 115.2978,
+   "dur": 32.0677,
+   "vo_at": 0.35,
+   "cues": [
+    [
+     0.444,
+     2.632,
+     "Mari lihat angkanya."
+    ],
+    [
+     2.585,
+     8.875,
+     "Untuk menang dua set terus, pemain dahulunya memerlukan sekurang-kurangnya 42 mata."
+    ],
+    [
+     8.875,
+     11.565,
+     "Kini, hanya 30 mata."
+    ],
+    [
+     11.565,
+     16.527,
+     "Itu 28.6 peratus kurang mata kemenangan minimum."
+    ],
+    [
+     16.527,
+     21.441,
+     "Ingat, ini merujuk kepada mata minimum, bukan tempoh perlawanan."
+    ],
+    [
+     21.441,
+     31.047,
+     "BWF menyasarkan perlawanan lebih pantas, detik kritikal lebih awal, serta potensi mengurangkan keletihan pemain dan menarik lebih ramai penonton."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "start": 147.3654,
+   "dur": 21.0186,
+   "vo_at": 0.35,
+   "cues": [
+    [
+     0.444,
+     3.16,
+     "Jadi, siapa lebih untung?"
+    ],
+    [
+     3.113,
+     9.292,
+     "Pemain agresif, dengan smash kencang dan gerak kaki pantas, mungkin mendapat kelebihan."
+    ],
+    [
+     9.292,
+     16.319,
+     "Namun pemain bertahan, yang gemar rali panjang dan kawalan, juga boleh menyesuaikan strategi mereka."
+    ],
+    [
+     16.319,
+     19.992,
+     "Jawapan sebenar hanya akan terbukti di gelanggang."
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 168.384,
+   "dur": 11.616,
+   "vo_at": 0.35,
+   "cues": [
+    [
+     0.444,
+     6.932,
+     "Pada pendapat anda, format 15 mata lebih menarik, atau 21 mata masih terbaik?"
+    ],
+    [
+     6.885,
+     10.017,
+     "Kongsikan pendapat anda di ruangan komen."
+    ]
+   ]
+  }
+ ]
+}
